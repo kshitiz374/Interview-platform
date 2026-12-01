@@ -2,7 +2,7 @@
 
 Production-style mock interview app with adaptive difficulty, per-question timers, and a structured readiness report. Built with React 19, TypeScript (strict), Vite, and a finite-state interview engine that keeps domain logic out of the UI layer.
 
-## Highlights
+## Highlight
 
 - Resume and job-description aware question generation
 - Tiered difficulty that adapts from consecutive performance
